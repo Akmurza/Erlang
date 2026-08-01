@@ -89,6 +89,9 @@ even_numbers(List) ->
 sum_numbers(List) ->
     lists:foldl(fun(Number, Total) -> Number + Total end, 0, List).
 
+
+
+
 % safe_divide demonstrates exception handling with try...catch.
 safe_divide(Numerator, Denominator) ->
     try Numerator div Denominator of
